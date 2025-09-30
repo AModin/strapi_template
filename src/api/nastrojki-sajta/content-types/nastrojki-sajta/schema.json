@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "nastrojki_sajtas",
+  "info": {
+    "singularName": "nastrojki-sajta",
+    "pluralName": "nastrojki-sajtas",
+    "displayName": "Настройки сайта"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

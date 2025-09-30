@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "kategoriis",
+  "info": {
+    "singularName": "kategorii",
+    "pluralName": "kategoriis",
+    "displayName": "Категории"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "menyu": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::menyu.menyu",
+      "inversedBy": "kategoriis"
+    }
+  }
+}

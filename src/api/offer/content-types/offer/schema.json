@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "offers",
+  "info": {
+    "singularName": "offer",
+    "pluralName": "offers",
+    "displayName": "Варианты сервировки"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Price": {
+      "type": "decimal"
+    },
+    "menyu": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::menyu.menyu",
+      "inversedBy": "varianty_servirovkis"
+    }
+  }
+}

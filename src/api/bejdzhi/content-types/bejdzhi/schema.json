@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bejdzhis",
+  "info": {
+    "singularName": "bejdzhi",
+    "pluralName": "bejdzhis",
+    "displayName": "Бейджи"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "menyus",
+  "info": {
+    "singularName": "menyu",
+    "pluralName": "menyus",
+    "displayName": "Меню"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Description": {
+      "type": "string"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "varianty_servirovkis": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::offer.offer",
+      "mappedBy": "menyu"
+    },
+    "kategoriis": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::kategorii.kategorii",
+      "mappedBy": "menyu"
+    },
+    "tipy": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::tipy.tipy",
+      "inversedBy": "menyu"
+    }
+  }
+}
